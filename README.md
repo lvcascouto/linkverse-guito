@@ -4,11 +4,11 @@
 
 # Linkverse // Guito TRFZ
 
-**Traço. Música. Vivência.**
+**Plataforma de links desenvolvida sob medida para centralizar lançamentos e contato pela Lucas Code**
 
-[![Status](https://img.shields.io/badge/status-em%20produção-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)]()&nbsp;
+[![Status](https://img.shields.io/badge/status-publicado-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)]()&nbsp;
 [![Produto](https://img.shields.io/badge/produto-Linkverse-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)]()&nbsp;
-[![Finalidade](https://img.shields.io/badge/finalidade-freelance-e8e4de?style=flat-square&labelColor=7a1f1f&color=1c1b2e)]()&nbsp;
+[![Finalidade](https://img.shields.io/badge/finalidade-conceito-e8e4de?style=flat-square&labelColor=7a1f1f&color=1c1b2e)]()&nbsp;
 [![Licença](https://img.shields.io/badge/licença-personalizada-e8e4de?style=flat-square&labelColor=ef4444&color=1c1b2e)](./LICENSE)
 ![GitHub Repo stars](https://img.shields.io/github/stars/lucas16716/4zero4?style=social)
 
