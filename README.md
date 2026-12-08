@@ -4,7 +4,7 @@
 
 # Guito TRFZ // Linkverse
 
-**Plataforma de links e vitrine musical desenvolvido sob medida com foco em identidade visual pela Lucas Code**
+**Plataforma de links e vitrine musical desenvolvida sob medida com foco em identidade visual pela Lucas Code**
 
 [![Status](https://img.shields.io/badge/status-publicado-e8e4de?style=flat-square&labelColor=10b981&color=1c1b2e)]()&nbsp;
 [![Produto](https://img.shields.io/badge/produto-linkverse-e8e4de?style=flat-square&labelColor=3437e6&color=1c1b2e)]()&nbsp;
@@ -15,7 +15,7 @@
 </div>
 
 <p align="center">
-  <a href="#projeto">Sobre</a>&nbsp;&nbsp;|&nbsp;
+  <a href="#projeto">Projeto</a>&nbsp;&nbsp;|&nbsp;
   <a href="#destaques-técnicos">Destaques Técnicos</a>&nbsp;&nbsp;|&nbsp;
   <a href="#tecnologias">Tecnologias</a>&nbsp;&nbsp;|&nbsp;
   <a href="#linkverse">Linkverse</a>
@@ -78,8 +78,6 @@ Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
 ---
 
 <div align="center">
-
-<a name="lucas-code"></a>
 
 <sub>**`</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ**</sub><br><br>
 **ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**<br>
