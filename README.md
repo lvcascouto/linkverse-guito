@@ -25,7 +25,7 @@
 
 ## PROJETO
 
-_Traço. Música. Vivência._
+*Traço. Música. Vivência.*
 
 O **Linkverse do Guito TRFZ** é um projeto conceitual desenvolvido para o artista, centralizando plataformas de streaming, lançamentos musicais, canais de contato e destacando o movimento **BECO**, tudo em uma única interface com identidade exclusiva.
 
