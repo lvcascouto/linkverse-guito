@@ -61,9 +61,9 @@ A implementação utiliza a arquitetura **[AXIS](https://github.com/lvcascouto/a
 
 O **Linkverse** é uma linha de hubs de links personalizados desenvolvida pela **LUCAS CODE**.
 
-Cada projeto é criado individualmente para refletir a identidade visual, os objetivos e a estratégia digital de cada cliente ou artista, oferecendo uma alternativa mais personalizada e profissional aos agregadores de links tradicionais.
+Cada projeto é construído de forma individual, considerando a identidade visual, os objetivos comerciais e a estratégia digital de cada cliente.
 
-A proposta combina organização de conteúdo, presença visual e direcionamento para os principais canais de uma marca ou profissional.
+A proposta é oferecer uma alternativa mais personalizada e profissional aos agregadores de links tradicionais, reunindo presença visual, organização de conteúdo e direcionamento para os principais canais de uma marca.
 
 Este repositório representa o **segundo case do produto Linkverse**, ao lado do [Linkverse M&A Consultoria Câmbio](https://github.com/lvcascouto/linkverse-ma).
 
