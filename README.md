@@ -78,9 +78,11 @@ Veja o arquivo [LICENSE](./LICENSE) para mais detalhes.
 ---
 
 <div align="center">
+  
+###### `</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ
 
-<sub>**`</>` ᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ**</sub><br><br>
-**ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**<br>
+**ʟᴜᴄᴀꜱ ᴄᴏᴅᴇ // ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ꜱᴛᴜᴅɪᴏ**
+<br>
 <sub>ꜱᴛᴜᴅɪᴏ · <a href="https://lvcascode.com.br">lvcascode.com.br</a> &emsp; ɪɴꜱᴛᴀ · <a href="https://instagram.com/lucascode.studio">@lucascode.studio</a> &emsp; ʟɪɴᴋᴇᴅɪɴ · <a href="https://linkedin.com/in/lucascouto-dev">in/lucascouto-dev</a></sub>
 
 </div>
